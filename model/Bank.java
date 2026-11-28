@@ -56,4 +56,8 @@ public class Bank {
             }
         }
     }
+
+    public List<Customer> getCustomers() {
+    return customers;
+     }
 }
